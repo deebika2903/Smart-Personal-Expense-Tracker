@@ -1,0 +1,26 @@
+[
+    {
+        "name": "bus",
+        "amount": 50.0,
+        "category": "trave",
+        "date": "Not recorded"
+    },
+    {
+        "name": "dinner",
+        "amount": 50.0,
+        "category": "food",
+        "date": "Not recorded"
+    },
+    {
+        "name": "lunch",
+        "amount": 120.0,
+        "category": "food",
+        "date": "2026-12-13"
+    },
+    {
+        "name": "lunch",
+        "amount": 100.0,
+        "category": "food",
+        "date": "2026-12-13"
+    }
+]
